@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigateur S89 • Core V3 — Groupe KMS & COJEPAG</title>
+    <meta name="description" content="Téléchargez l'application officielle Navigateur S89 Core V3 : KMS Finance, Télécom VoIP, TV224 et mode Hors-Ligne Zone Blanche.">
+    <style>
+        :root {
+            --bg-dark: #090d16;
+            --card-bg: #111827;
+            --border-color: #1f2937;
+            --gold: #f59e0b;
+            --gold-hover: #d97706;
+            --emerald: #10b981;
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .top-dedication {
+            text-align: center;
+            font-size: 0.78rem;
+            color: var(--gold);
+            font-style: italic;
+            padding: 12px 15px;
+            background: rgba(245, 158, 11, 0.08);
+            border-bottom: 1px solid rgba(245, 158, 11, 0.25);
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 15px 30px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.15);
+            color: var(--emerald);
+            border: 1px solid rgba(16, 185, 129, 0.4);
+            padding: 5px 14px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: 2.1rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 12px;
+        }
+
+        h1 span {
+            color: var(--gold);
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .download-box {
+            background: var(--card-bg);
+            border: 1px solid rgba(245, 158, 11, 0.4);
+            border-radius: 16px;
+            padding: 28px 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            margin-bottom: 35px;
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background: var(--gold);
+            color: #090d16;
+            font-size: 1.15rem;
+            font-weight: 800;
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            transition: transform 0.2s, background 0.2s;
+            width: 100%;
+            max-width: 380px;
+        }
+
+        .btn-download:hover {
+            background: var(--gold-hover);
+            transform: translateY(-2px);
+        }
+
+        .file-meta {
+            margin-top: 14px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .section-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .card h3 {
+            font-size: 1.05rem;
+            color: #ffffff;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .install-guide {
+            background: rgba(16, 185, 129, 0.06);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 40px;
+        }
+
+        .install-guide h2 {
+            color: var(--emerald);
+            font-size: 1.2rem;
+            margin-bottom: 16px;
+        }
+
+        .steps {
+            list-style: none;
+        }
+
+        .steps li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 14px;
+            font-size: 0.95rem;
+        }
+
+        .step-num {
+            background: var(--emerald);
+            color: #090d16;
+            font-weight: 800;
+            min-width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            margin-top: 2px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 15px;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-dedication">
+        « Au nom d'Allah le Tout-Puissant, avec la bénédiction du Prophète Mohamad (PSL), de nos ancêtres, de mon défunt père, de ma mère et de ma famille qui vit avec moi — Érigé au nom du COJEPAG & du Groupe KMS. »
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="badge">● ARCHITECTURE OFFLINE-FIRST • ZONE BLANCHE</div>
+            <h1>NAVIGATEUR <span>S89</span> • CORE V3</h1>
+            <p class="subtitle">
+                L'écosystème numérique unifié du Groupe KMS & COJEPAG : services financiers, télécommunications VoIP, télévision et synchronisation territoriale.
+            </p>
+        </header>
+
+        <section class="download-box">
+            <a href="S89-Core-V3.apk" class="btn-download">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Télécharger l'APK (Android)
+            </a>
+            <div class="file-meta">
+                Version 3.0 • Compatible Android 8.0+ • Mode Hors-Ligne intégré
+            </div>
+        </section>
+
+        <h2 class="section-title">Services Intégrés dans l'Application</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>💳 KMS Finance (*777#)</h3>
+                <p>Gestion des portefeuilles multi-devises, conversion instantanée et commissions agents.</p>
+            </div>
+            <div class="card">
+                <h3>📡 KMS Télécom VoIP</h3>
+                <p>Appels audio et visioconférences haute disponibilité avec mode bande passante réduite.</p>
+            </div>
+            <div class="card">
+                <h3>📺 COJEPAG TV224</h3>
+                <p>Accès direct au bouquet de chaînes TV et à la régie numérique intégrée.</p>
+            </div>
+            <div class="card">
+                <h3>🛰️ Mode Zone Blanche</h3>
+                <p>Saisie et enregistrement local chiffré sans Internet avec synchronisation automatique dès le retour du réseau.</p>
+            </div>
+        </div>
+
+        <section class="install-guide">
+            <h2>Comment installer l'application sur votre téléphone ?</h2>
+            <ul class="steps">
+                <li>
+                    <span class="step-num">1</span>
+                    <div>Appuyez sur le bouton doré <strong>« Télécharger l'APK »</strong> ci-dessus et attendez la fin du téléchargement.</div>
+                </li>
+                <li>
+                    <span class="step-num">2</span>
+                    <div>Ouvrez le fichier téléchargé depuis vos notifications ou votre dossier <strong>Téléchargements</strong>.</div>
+                </li>
+                <li>
+                    <span class="step-num">3</span>
+                    <div>Si Android affiche un message de sécurité, appuyez sur <strong>« Paramètres »</strong> puis activez <strong>« Autoriser cette source »</strong>.</div>
+                </li>
+                <li>
+                    <span class="step-num">4</span>
+                    <div>Appuyez sur <strong>« Installer »</strong> puis ouvrez <strong>Navigateur S89</strong> pour accéder à tous vos services.</div>
+                </li>
+            </ul>
+        </section>
+
+        <footer>
+            &copy; 2026 Groupe KMS & COJEPAG — Tous droits réservés.
+        </footer>
+    </div>
+
+</body>
+</html>
